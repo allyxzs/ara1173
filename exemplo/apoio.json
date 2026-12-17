@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Ramp at home entrance",
+    "area": "home",
+    "urgency": 5,
+    "effort": 3,
+    "helper_available": true,
+    "cost_level": 1
+  },
+  {
+    "title": "Grab bars in bathroom",
+    "area": "home",
+    "urgency": 5,
+    "effort": 2,
+    "helper_available": true,
+    "cost_level": 1
+  },
+  {
+    "title": "Accessible transport card",
+    "area": "transport",
+    "urgency": 4,
+    "effort": 1,
+    "helper_available": false,
+    "cost_level": 0
+  },
+  {
+    "title": "Adjustable desk at work",
+    "area": "work",
+    "urgency": 3,
+    "effort": 3,
+    "helper_available": true,
+    "cost_level": 2
+  },
+  {
+    "title": "Wheelchair sports group",
+    "area": "leisure",
+    "urgency": 2,
+    "effort": 2,
+    "helper_available": true,
+    "cost_level": 0
+  },
+  {
+    "title": "Physiotherapy referral",
+    "area": "health",
+    "urgency": 4,
+    "effort": 2,
+    "helper_available": false,
+    "cost_level": 1
+  }
+]
